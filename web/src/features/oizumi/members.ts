@@ -1,0 +1,16 @@
+export const members = [
+  { seat: 1, name: "新井 恵介", role: "" },
+  { seat: 2, name: "新井 信吾", role: "" },
+  { seat: 3, name: "須藤 真理", role: "" },
+  { seat: 4, name: "岩瀬 伸丈", role: "" },
+  { seat: 5, name: "森 麻映", role: "" },
+  { seat: 6, name: "井内 信吾", role: "" },
+  { seat: 7, name: "黒澤 佳代子", role: "" },
+  { seat: 8, name: "澁木 茂", role: "副議長" },
+  { seat: 9, name: "塚田 義一", role: "" },
+  { seat: 10, name: "佐藤 久芳", role: "" },
+  { seat: 12, name: "田邉 信雄", role: "" },
+  { seat: 13, name: "宮永 万里子", role: "" },
+  { seat: 14, name: "山口 将", role: "議長" },
+  { seat: 15, name: "青木 満", role: "" },
+];

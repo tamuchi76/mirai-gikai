@@ -1,4 +1,12 @@
-# みらい議会
+# みらい議会＠大泉町
+
+> **みらい議会＠大泉町**は、個人が非公式に運営するサイトです。チームみらいの公式サイトではありません。
+>
+> 本リポジトリは、公式リポジトリ [team-mirai/mirai-gikai](https://github.com/team-mirai/mirai-gikai) を Fork し、群馬県大泉町議会向けに改変したものです（改変日: 2026-12-19）。ライセンスは元の [AGPL-3.0](./LICENSE) に従います。改変後のソースコードは本リポジトリで公開しています。
+>
+> 画像などのバイナリアセットは `web/assets-base64/` に base64 テキストとして保存しており、ビルド前に `web/scripts/decode-assets.mjs` が自動で復元します（`web/package.json` の `prebuild`/`build` と `web/vercel.json` の `buildCommand` に組み込み済み）。
+
+## 元プロジェクトについて（みらい議会）
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/team-mirai-volunteer/mirai-gikai)
 [![codecov](https://codecov.io/gh/team-mirai/mirai-gikai/branch/develop/graph/badge.svg)](https://codecov.io/gh/team-mirai/mirai-gikai)

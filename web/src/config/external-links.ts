@@ -1,14 +1,15 @@
 /**
- * 外部リンク定数
+ * 外部リンク定数（みらい議会＠大泉町・非公式運営）
+ * 誤り報告とソースコードは、このfork自身のリポジトリを指す。
  */
 export const EXTERNAL_LINKS = {
-  REPORT: "https://forms.gle/wJXXMt6cv2ZdiCgg6",
-  ABOUT_NOTE: "https://note.com/team_mirai_jp/n/nd1656aa5f86d",
-  DONATION: "https://team-mir.ai/support/donation",
-  TEAM_MIRAI_ABOUT: "https://team-mir.ai/about",
-  TERMS: "https://team-mir.ai/terms",
-  PRIVACY: "https://team-mir.ai/privacy",
-  FAQ: "https://team-mirai.notion.site/FAQ-28cf6f56bae180bd84e7f7ae80f806a1",
-  FORK_GUIDELINES_NOTE: "https://note.com/team_mirai_jp/n/nc59ec347e8c7",
-  GITHUB_REPO: "https://github.com/team-mirai/mirai-gikai",
+  REPORT: "https://github.com/tamuchi76/mirai-gikai/issues",
+  ABOUT_NOTE: "/#about-heading",
+  DONATION: "https://github.com/tamuchi76/mirai-gikai",
+  TEAM_MIRAI_ABOUT: "/#about-heading",
+  TERMS: "/terms",
+  PRIVACY: "/privacy",
+  FAQ: "https://github.com/tamuchi76/mirai-gikai/issues",
+  FORK_GUIDELINES_NOTE: "https://github.com/tamuchi76/mirai-gikai",
+  GITHUB_REPO: "https://github.com/tamuchi76/mirai-gikai",
 } as const;

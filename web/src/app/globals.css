@@ -60,11 +60,11 @@
   /* Text */
   --color-mirai-text: #1f2937;
   --color-mirai-text-secondary: #404040;
-  --color-mirai-text-muted: #8e8e93;
-  --color-mirai-text-placeholder: #aeaeb2;
+  --color-mirai-text-muted: #374151;
+  --color-mirai-text-placeholder: #4b5563;
   --color-mirai-text-note: #4c4c4c;
   --color-mirai-text-subtle: #666666;
-  --color-mirai-text-close: #9f9b9b;
+  --color-mirai-text-close: #374151;
   --color-mirai-text-slate: #4b5563;
 
   /* Surface / Background */
@@ -83,7 +83,7 @@
 
   /* Stance semantic colors */
   --color-stance-for-bg: #ecfcf1;
-  --color-stance-for-badge-start: #e2f6f3;
+  --color-stance-for-badge-start: #e3ecf7;
   --color-stance-for-badge-end: #eef6e2;
   --color-stance-against: #c9272a;
   --color-stance-against-light: #d23c3f;
@@ -93,8 +93,8 @@
   --color-stance-neutral-badge-bg: #f7e8db;
   /* 国会での質疑（吹き出しは国会超速報の見た目にそろえる） */
   --color-diet-question-border: #d0dad7;
-  --color-diet-answer-bg: #e2f6f3;
-  --color-diet-answer-border: #bcecd3;
+  --color-diet-answer-bg: #e3ecf7;
+  --color-diet-answer-border: #dbe7f5;
   --color-diet-original-divider: #b5c1be;
   --color-diet-answer-original-divider: #7be0cc;
   --color-ai-summary-badge: #805f34;
@@ -115,25 +115,25 @@
   --color-mirai-progress-fill: #a9e89d;
 
   /* Gradient endpoints */
-  --color-mirai-gradient-start: #64d8c6;
-  --color-mirai-gradient-end: #bcecd3;
+  --color-mirai-gradient-start: #93b4d8;
+  --color-mirai-gradient-end: #dbe7f5;
 
   /* Team Mirai brand (party design system) */
-  --color-mirai-brand-teal: #30bca7;
-  --color-mirai-brand-teal-hover: #089781;
-  --color-mirai-brand-teal-deep: #17594f;
-  --color-mirai-brand-teal-ink: #0b4036;
-  --color-mirai-brand-mint: #e2f6f3;
+  --color-mirai-brand-teal: #1e3a5f;
+  --color-mirai-brand-teal-hover: #16304f;
+  --color-mirai-brand-teal-deep: #12283f;
+  --color-mirai-brand-teal-ink: #0d1f33;
+  --color-mirai-brand-mint: #e3ecf7;
 
   /* Topic analysis */
   --color-topic-info-bg: #e5f3f0;
   --color-topic-chip-bg: #f1f1f1;
-  --color-topic-count: #6b7775;
-  --color-topic-label: #909090;
+  --color-topic-count: #374151;
+  --color-topic-label: #374151;
   --color-topic-affected: #c8642a;
   --color-topic-industry: #2563a8;
-  --color-topic-expert: #0f8472;
-  --color-topic-citizen: #909090;
+  --color-topic-expert: #16304f;
+  --color-topic-citizen: #374151;
 
   /* 引用文の明朝体（Noto Serif JP） */
   --font-mirai-serif: var(--font-noto-serif-jp);
@@ -147,13 +147,13 @@
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: #2aa693;
-  --primary-accent: #0f8472;
+  --primary: #1e3a5f;
+  --primary-accent: #16304f;
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.656 0 0);
+  --muted-foreground: oklch(0.35 0 0);
   --accent: oklch(0.97 0 0);
   --accent-foreground: oklch(0.205 0 0);
   --destructive: oklch(0.577 0.245 27.325);
@@ -221,7 +221,7 @@
   }
 
   *:focus-visible {
-    outline: 2px solid var(--primary);
+    outline: 3px solid #b45309;
     outline-offset: 2px;
   }
 
@@ -231,7 +231,7 @@
   }
 
   button:focus-visible {
-    outline: 2px solid var(--primary);
+    outline: 3px solid #b45309;
     outline-offset: 2px;
   }
 
@@ -241,7 +241,7 @@
   }
 
   a:focus-visible {
-    outline: 2px solid var(--primary);
+    outline: 3px solid #b45309;
     outline-offset: 2px;
   }
 
@@ -251,7 +251,7 @@
   }
 
   table:focus-visible {
-    outline: 2px solid var(--primary);
+    outline: 3px solid #b45309;
     outline-offset: 2px;
   }
 
@@ -270,7 +270,7 @@
   }
 
   .bg-mirai-light-gradient {
-    background-image: linear-gradient(to bottom, #e2f6f3, #eef6e2);
+    background-image: linear-gradient(to bottom, #e3ecf7, #eef6e2);
   }
 
   .bg-mirai-white-fade {

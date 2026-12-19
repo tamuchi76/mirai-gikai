@@ -1,5 +1,4 @@
 import { describe, expect, it } from "vitest";
-import { BILLS_FEED_PATH } from "@/features/bills/shared/utils/bill-rss-feed";
 import { routes } from "@/lib/routes";
 import { policyLinks, primaryLinks } from "./footer.config";
 
@@ -12,11 +11,10 @@ describe("footer.config", () => {
     expect(hrefs).toContain(routes.developers());
   });
 
-  it("policyLinks に RSS フィードへのリンクがあり、ページではないファイルとして開く", () => {
-    const rss = policyLinks.find((link) => link.href === BILLS_FEED_PATH);
-
-    expect(rss).toMatchObject({ label: "RSS", file: true });
-    expect(rss?.external).toBeUndefined();
+  it("本家への寄附・FAQリンクを含まない", () => {
+    const hrefs = [...primaryLinks, ...policyLinks].map((l) => l.href);
+    expect(hrefs.join(" ")).not.toContain("team-mir.ai");
+    expect(hrefs).toContain("https://github.com/tamuchi76/mirai-gikai/issues");
   });
 
   it("内部リンクには external フラグが付かない", () => {
@@ -25,7 +23,7 @@ describe("footer.config", () => {
       routes.terms(),
       routes.privacy(),
       routes.developers(),
-      BILLS_FEED_PATH,
+      routes.billsList(),
     ]);
 
     for (const link of [...primaryLinks, ...policyLinks]) {
