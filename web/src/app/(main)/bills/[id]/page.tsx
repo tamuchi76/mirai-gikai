@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BillDetailClient } from "@/features/oizumi/bill-detail-client";
 import { allBillIds, datesText, getBill } from "@/features/oizumi/data";
 
 export function generateStaticParams() {
@@ -56,17 +57,7 @@ export default async function BillPage({
           賛否：{bill.vote || "議決なし"}
         </span>
       </p>
-      <h2 className="mt-8 text-xl font-bold text-neutral-900">内容の要約</h2>
-      <p className="mt-3 leading-8 text-neutral-900">
-        {bill.summary || "公式資料に要約の掲載はありません。"}
-      </p>
-      <h2 className="mt-8 text-xl font-bold text-neutral-900">
-        質疑・討論・答弁の要旨
-      </h2>
-      <p className="mt-3 leading-8 text-neutral-900">
-        {bill.discussion ||
-          "公式資料に質疑・討論・答弁の要旨掲載はありません。推測では補っていません。"}
-      </p>
+      <BillDetailClient bill={bill} />
       <h2 className="mt-8 text-xl font-bold text-neutral-900">公式出典</h2>
       {bill.sourceUrls && bill.sourceUrls.length > 0 ? (
         <ul className="mt-3 list-disc space-y-2 pl-5">

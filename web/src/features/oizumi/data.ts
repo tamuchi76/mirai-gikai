@@ -11,6 +11,8 @@ export type Bill = {
   result: string;
   vote?: string | null;
   summary?: string | null;
+  /** 簡単版：日常用語の短い説明（既存要約・公式資料の範囲内の言い換え） */
+  easy?: string | null;
   discussion?: string | null;
   sourceUrls?: string[];
 };
@@ -21,6 +23,8 @@ export type Question = {
   title: string;
   items?: string[];
   answerSummary?: string | null;
+  /** 簡単版：日常用語の短い説明（既存要約・公式資料の範囲内の言い換え） */
+  easy?: string | null;
   sourceUrls?: string[];
 };
 export type Source = { label: string; url: string; kind?: string };
@@ -91,7 +95,23 @@ async function loadFromNeon(): Promise<SessionData[] | null> {
 }
 
 export async function getSessions(): Promise<SessionData[]> {
-  return (await loadFromNeon()) ?? bundled;
+  const fromNeon = await loadFromNeon();
+  if (!fromNeon) return bundled;
+  // Neon側のpayloadに簡単版（easy）が無い場合は同梱JSONから補う
+  const easyBills = new Map(
+    bundled.flatMap((s) => s.bills.map((b) => [b.id, b.easy] as const))
+  );
+  const easyQuestions = new Map(
+    bundled.flatMap((s) =>
+      s.questions.map((q) => [`${s.id}-${q.seat}`, q.easy] as const)
+    )
+  );
+  for (const session of fromNeon) {
+    for (const bill of session.bills) bill.easy ??= easyBills.get(bill.id);
+    for (const q of session.questions)
+      q.easy ??= easyQuestions.get(`${session.id}-${q.seat}`);
+  }
+  return fromNeon;
 }
 
 export async function getBill(id: string) {

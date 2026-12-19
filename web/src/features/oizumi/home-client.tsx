@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
 import type { SessionData } from "./data";
 import { members } from "./members";
+import { EasyBadge, useViewMode, ViewModeToggle } from "./view-mode";
 
 function sourceLabel(url: string) {
   return url.toLowerCase().includes(".pdf")
@@ -13,6 +14,8 @@ function sourceLabel(url: string) {
 export function HomeClient({ sessions }: { sessions: SessionData[] }) {
   const [active, setActive] = useState(sessions.length - 1);
   const [query, setQuery] = useState("");
+  const { mode, setMode } = useViewMode();
+  const easy = mode === "easy";
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const session = sessions[active];
   const q = query.trim();
@@ -21,7 +24,9 @@ export function HomeClient({ sessions }: { sessions: SessionData[] }) {
       session.bills.filter(
         (b) =>
           !q ||
-          `${b.type}第${b.number}号 ${b.title} ${b.summary ?? ""}`.includes(q)
+          `${b.type}第${b.number}号 ${b.title} ${b.summary ?? ""} ${b.easy ?? ""}`.includes(
+            q
+          )
       ),
     [session, q]
   );
@@ -30,7 +35,9 @@ export function HomeClient({ sessions }: { sessions: SessionData[] }) {
       session.questions.filter(
         (x) =>
           !q ||
-          `${x.member} ${x.title} ${(x.items ?? []).join(" ")}`.includes(q)
+          `${x.member} ${x.title} ${(x.items ?? []).join(" ")} ${x.easy ?? ""}`.includes(
+            q
+          )
       ),
     [session, q]
   );
@@ -64,6 +71,7 @@ export function HomeClient({ sessions }: { sessions: SessionData[] }) {
           次の令和9年3月定例会は開催予定です（資料は開催後に掲載します）。
           各会期の議案は全件掲載し、一般質問は議員1人ごとのカードで表示します。議員や質問への評価・点数付けはしていません。
         </p>
+        <ViewModeToggle mode={mode} setMode={setMode} />
         <div className="mt-6">
           <label htmlFor="search" className="font-bold text-neutral-900">
             議案と一般質問を検索
@@ -169,7 +177,12 @@ export function HomeClient({ sessions }: { sessions: SessionData[] }) {
                       賛否：{b.vote || "議決なし"}
                     </span>
                   </p>
-                  {b.summary ? (
+                  {easy && b.easy ? (
+                    <p className="mt-2 leading-7 text-neutral-900">
+                      <EasyBadge />
+                      {b.easy}
+                    </p>
+                  ) : b.summary ? (
                     <p className="mt-2 leading-7 text-neutral-900">
                       {b.summary}
                     </p>
@@ -207,17 +220,26 @@ export function HomeClient({ sessions }: { sessions: SessionData[] }) {
                   <p className="mt-2 font-bold leading-7 text-neutral-900">
                     {x.title}
                   </p>
-                  {x.items && x.items.length > 0 ? (
-                    <ul className="mt-2 list-disc space-y-1 pl-5 leading-7 text-neutral-900">
-                      {x.items.map((item) => (
-                        <li key={item}>{item}</li>
-                      ))}
-                    </ul>
-                  ) : null}
-                  <p className="mt-3 leading-7 text-neutral-900">
-                    <span className="font-bold">答弁要旨：</span>
-                    {x.answerSummary || "公式資料に未掲載です。"}
-                  </p>
+                  {easy && x.easy ? (
+                    <p className="mt-2 leading-7 text-neutral-900">
+                      <EasyBadge />
+                      {x.easy}
+                    </p>
+                  ) : (
+                    <>
+                      {x.items && x.items.length > 0 ? (
+                        <ul className="mt-2 list-disc space-y-1 pl-5 leading-7 text-neutral-900">
+                          {x.items.map((item) => (
+                            <li key={item}>{item}</li>
+                          ))}
+                        </ul>
+                      ) : null}
+                      <p className="mt-3 leading-7 text-neutral-900">
+                        <span className="font-bold">答弁要旨：</span>
+                        {x.answerSummary || "公式資料に未掲載です。"}
+                      </p>
+                    </>
+                  )}
                   {x.sourceUrls && x.sourceUrls.length > 0 ? (
                     <ul className="mt-3 space-y-1">
                       {x.sourceUrls.map((url) => (
