@@ -85,7 +85,7 @@ describe("isDevRoute", () => {
   });
 });
 
-describe("middleware（大泉町版）", () => {
+describe("middleware（熊谷市版）", () => {
   it("議案詳細URLをリダイレクトしない", async () => {
     const res = await middleware(
       new NextRequest("http://localhost/bills/2026-12-gian-65?difficulty=hard")

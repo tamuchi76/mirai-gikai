@@ -5,7 +5,7 @@ export interface SocialLink {
   hasBorder: boolean;
 }
 
-// みらい議会＠大泉町（非公式運営）では本家のSNSリンクを表示しない。
+// みらい議会＠熊谷市（非公式運営）では本家のSNSリンクを表示しない。
 export const SOCIAL_LINKS: Record<string, SocialLink> = {};
 
 export const getSocialLinksArray = (): Array<SocialLink & { key: string }> =>

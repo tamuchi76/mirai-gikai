@@ -1,4 +1,4 @@
-// みらい議会＠大泉町では本家向け導線を表示しない。
+// みらい議会＠熊谷市では本家向け導線を表示しない。
 export function TeamMirai() {
   return null;
 }

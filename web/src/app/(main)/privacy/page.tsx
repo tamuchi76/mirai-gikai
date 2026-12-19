@@ -7,7 +7,7 @@ export default function PrivacyPage() {
         プライバシーポリシー
       </h1>
       <p className="mt-3 leading-8 text-neutral-900">
-        「みらい議会＠大泉町」は、大泉町議会公式サイトの資料をもとに、個人が非公式に運営するサイトです。
+        「みらい議会＠熊谷市」は、熊谷市議会公式サイトの資料をもとに、個人が非公式に運営するサイトです。
         チームみらいの公式サイトではなく、政党チームみらいが運営しているものではありません。
         AIインタビュー等のAI機能は提供していません。
       </p>
@@ -27,7 +27,7 @@ export default function PrivacyPage() {
       <h2 className="mt-8 text-xl font-bold text-neutral-900">お問い合わせ</h2>
       <p className="mt-3 leading-8 text-neutral-900">
         <a
-          className="font-bold text-[#1e3a5f] underline underline-offset-4"
+          className="font-bold text-[#14532d] underline underline-offset-4"
           href="https://github.com/tamuchi76/mirai-gikai/issues"
           target="_blank"
           rel="noopener noreferrer"
@@ -37,7 +37,7 @@ export default function PrivacyPage() {
       </p>
       <p className="mt-6 text-neutral-900">
         <Link
-          className="font-bold text-[#1e3a5f] underline underline-offset-4"
+          className="font-bold text-[#14532d] underline underline-offset-4"
           href="/terms"
         >
           利用規約を見る

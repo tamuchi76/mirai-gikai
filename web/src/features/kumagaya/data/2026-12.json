@@ -1,0 +1,1055 @@
+{
+  "session": {
+    "name": "令和8年第4回熊谷市議会定例会（12月定例会）",
+    "dates": "2026年11月30日（月）〜12月18日（金）",
+    "overview": "会期は2026年11月30日から12月18日までの19日間。11月30日に開会し、会議録署名議員の指名、会期の決定、議会閉会中の調査事項報告の後、決算審査の各委員長報告・質疑・討論・採決が行われ、令和7年度決算に係る議案第59号から第64号が認定（第63号・第64号は認定及び原案可決）された。同日、報告事項、市長の提案理由の説明、全議案の上程・議案説明が行われた。12月3日に全議案に対する質疑と各常任委員会への付託、請願の委員会付託が行われ、12月4日・8日に総務文教常任委員会と環境産業常任委員会、12月7日・9日に市民福祉常任委員会と都市建設常任委員会が開かれた。一般質問は21人の議員から通告があり、12月10日、11日、14日の3日間に行われた（12月15日は休会）。12月18日に各委員長報告・質疑・討論・採決と追加議案の上程・質疑・討論・採決が行われ、補正予算や条例改正、指定管理者の指定など議案第91号から第116号、追加の議案第117号から第127号、委員会提出議案第2号、議員提出議案第10号が原案可決（人事案件の議案第120号から第127号は同意）され、請願第13号は一部採択となった。同日に閉会した。なお、11月30日に認定された令和7年度決算議案第59号〜第64号は、9月定例会に提出され閉会中審査となった議案のため、9月定例会のタブに掲載している。"
+  },
+  "bills": [
+    {
+      "id": "2026-12-houkoku-51",
+      "type": "報告",
+      "number": 51,
+      "title": "専決処分の報告について（熊谷市廃棄物の減量及び適正処理に関する条例の一部を改正する条例）",
+      "result": "報告",
+      "vote": "採決なし（報告事項。審議結果PDFに賛否の掲載なし）",
+      "summary": "令和8年10月27日付けで専決処分した条例改正（第15条第1項中「同条第3項」を「同条第4項」に改めるもの）の報告。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_06.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1004625/1007099.html"
+      ]
+    },
+    {
+      "id": "2026-12-houkoku-52",
+      "type": "報告",
+      "number": 52,
+      "title": "専決処分の報告について（損害賠償の額の決定及び和解について）",
+      "result": "報告",
+      "vote": "採決なし（報告事項。審議結果PDFに賛否の掲載なし）",
+      "summary": "市道における事故（令和8年3月24日、宮前町二丁目47番2地先）による損害賠償29,443円（治療費及び休業補償費）の額の決定及び和解について、令和8年9月16日付けで専決処分したことの報告。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_06.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1004625/1007099.html"
+      ]
+    },
+    {
+      "id": "2026-12-houkoku-53",
+      "type": "報告",
+      "number": 53,
+      "title": "専決処分の報告について（損害賠償の額の決定及び和解について）",
+      "result": "報告",
+      "vote": "採決なし（報告事項。審議結果PDFに賛否の掲載なし）",
+      "summary": "熊谷南小学校内における事故（令和8年7月7日、除草作業中に飛散した石による相手方車両の損傷）による損害賠償41,800円（自動車修理費）の額の決定及び和解について、令和8年9月28日付けで専決処分したことの報告。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_06.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1004625/1007099.html"
+      ]
+    },
+    {
+      "id": "2026-12-gian-91",
+      "type": "議案",
+      "number": 91,
+      "title": "令和8年度熊谷市一般会計補正予算（第3号）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "提案理由（要旨）では、民生費で保育所等の運営に係る公定価格の改定や障害者自立支援給付事業の利用者等の増加、農林水産業費で担い手育成支援事業の農業用機械導入補助などを追加し、財源に国・県支出金、寄附金、前年度繰越金などを充てること、また（仮称）新熊谷衛生センター整備等に係る債務負担行為の追加が説明されている。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_10.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-92",
+      "type": "議案",
+      "number": 92,
+      "title": "令和8年度熊谷市国民健康保険特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "国民健康保険特別会計の補正予算（第1号）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-93",
+      "type": "議案",
+      "number": 93,
+      "title": "令和8年度熊谷市熊谷都市計画事業土地区画整理事業特別会計補正予算（第2号）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷都市計画事業土地区画整理事業特別会計の補正予算（第2号）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-94",
+      "type": "議案",
+      "number": 94,
+      "title": "令和8年度熊谷市後期高齢者医療特別会計補正予算（第1号）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "後期高齢者医療特別会計の補正予算（第1号）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-95",
+      "type": "議案",
+      "number": 95,
+      "title": "令和8年度熊谷市水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "水道事業会計の補正予算（第1号）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-96",
+      "type": "議案",
+      "number": 96,
+      "title": "令和8年度熊谷市下水道事業会計補正予算（第1号）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "下水道事業会計の補正予算（第1号）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-97",
+      "type": "議案",
+      "number": 97,
+      "title": "熊谷市財政事情の作成及び公表に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "地方自治法の一部改正に伴う財政事情の公表の時期、内容及び方法の見直し等を行う条例改正（令和9年4月1日施行）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-98",
+      "type": "議案",
+      "number": 98,
+      "title": "熊谷市立老人福祉センター条例の一部を改正する条例",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷市立別府荘を廃止するための条例改正（令和9年4月1日施行）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-99",
+      "type": "議案",
+      "number": 99,
+      "title": "熊谷市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "地方公営企業法の一部改正に伴い、業務状況説明書類の作成時期を見直す条例改正（令和9年4月1日施行）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-100",
+      "type": "議案",
+      "number": 100,
+      "title": "熊谷市行政手続等における情報通信の技術の利用に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "行政手続等の利便性向上のため、登記事項証明書等の添付書面等の省略を可能とする規定の整備等を行う条例改正。題名を「熊谷市情報通信技術を活用した行政の推進に関する条例」に改める（令和9年4月1日施行）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-101",
+      "type": "議案",
+      "number": 101,
+      "title": "熊谷市火災予防条例の一部を改正する条例",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "調理に用いる器具の周囲で使用する排気ダクト、グリス除去装置等の管理に関する基準を定める条例改正（令和9年4月1日施行）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-102",
+      "type": "議案",
+      "number": 102,
+      "title": "熊谷市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "放課後児童健全育成事業の設備及び運営に関する基準の一部改正に伴い、放課後児童支援員が有すべき資格に関する規定を追加する条例改正（令和9年4月1日施行）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-103",
+      "type": "議案",
+      "number": 103,
+      "title": "熊谷市立第一水光園庭球場条例を廃止する条例",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷市立第一水光園庭球場を廃止する条例（令和9年4月1日施行）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-104",
+      "type": "議案",
+      "number": 104,
+      "title": "工事請負契約の締結についての変更について（（仮称）第2中央生涯活動センター電気工事）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "（仮称）第2中央生涯活動センター電気工事に係る請負契約金額を277,475,000円から296,679,900円に増額する変更。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-105",
+      "type": "議案",
+      "number": 105,
+      "title": "工事請負契約の締結についての変更について（（仮称）第2中央生涯活動センター設備工事）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "（仮称）第2中央生涯活動センター設備工事に係る請負契約金額を230,560,000円から239,233,500円に増額する変更。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-106",
+      "type": "議案",
+      "number": 106,
+      "title": "工事請負契約の締結についての変更について（熊谷市立熊谷西小学校特別教室棟改修建築工事）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷市立熊谷西小学校特別教室棟改修建築工事に係る請負契約金額を430,320,000円から432,850,000円に増額する変更。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-107",
+      "type": "議案",
+      "number": 107,
+      "title": "工事請負契約の締結についての変更について（熊谷市立佐谷田小学校教室棟改修建築工事（2期））",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷市立佐谷田小学校教室棟改修建築工事に係る請負契約金額を151,800,000円から156,970,000円に増額する変更。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-108",
+      "type": "議案",
+      "number": 108,
+      "title": "公の施設の指定管理者の指定について（熊谷市立老人憩の家平戸荘）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷市立老人憩の家平戸荘の指定管理者として熊谷市平戸自治会を指定するもの（指定期間：令和9年4月1日から令和14年3月31日まで）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-109",
+      "type": "議案",
+      "number": 109,
+      "title": "公の施設の指定管理者の指定について（熊谷運動公園及び南運動場）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷運動公園及び南運動場の指定管理者を指定するもの（指定期間：令和9年4月1日から令和14年3月31日まで）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-110",
+      "type": "議案",
+      "number": 110,
+      "title": "公の施設の指定管理者の指定について（妻沼運動公園等）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "妻沼運動公園等の指定管理者を指定するもの（指定期間：令和9年4月1日から令和14年3月31日まで）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-111",
+      "type": "議案",
+      "number": 111,
+      "title": "公の施設の指定管理者の指定について（別府沼公園等）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "別府沼公園等の指定管理者を指定するもの（指定期間：令和9年4月1日から令和12年3月31日まで）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-112",
+      "type": "議案",
+      "number": 112,
+      "title": "公の施設の指定管理者の指定について（熊谷市立荻野吟子記念館）",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷市立荻野吟子記念館の指定管理者として特定非営利活動法人めぬまガイドボランティア阿うんの会を指定するもの（指定期間：令和9年4月1日から令和14年3月31日まで）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-113",
+      "type": "議案",
+      "number": 113,
+      "title": "埼玉県市町村総合事務組合の規約変更について",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "久喜宮代衛生組合の脱退に伴い、埼玉県市町村総合事務組合規約を変更することについて協議するもの（規約は令和9年4月1日施行）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-114",
+      "type": "議案",
+      "number": 114,
+      "title": "埼玉北部広域消防指令事務協議会の設置について",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷市、行田市、秩父広域市町村圏組合、児玉郡市広域市町村圏組合及び深谷市が消防指令に関する事務を共同して管理・執行するため、埼玉北部広域消防指令事務協議会を設置することについて協議するもの（規約は令和9年5月1日施行）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-115",
+      "type": "議案",
+      "number": 115,
+      "title": "市道路線の認定について",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "開発行為に伴い本市に帰属された道路（市道妻沼3607号線）を市道路線として認定するもの。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-116",
+      "type": "議案",
+      "number": 116,
+      "title": "市道路線の廃止について",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "道路用地の売払いのため、市道路線（市道11001号線、市道80284号線、市道江南4094号線、市道江南4095号線）を廃止するもの。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-seigan-13",
+      "type": "請願",
+      "number": 13,
+      "title": "「埼玉県立熊谷高等学校と埼玉県立熊谷女子高等学校の再編案の再検討及び当事者への丁寧な説明を求める意見書」の提出を求める請願",
+      "result": "一部採択",
+      "vote": "賛成多数（反対5、欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "令和8年11月26日受理。請願者は埼玉県立熊谷女子高等学校生徒会執行部外1名、紹介議員は臼杵健、桜井くるみ、腰塚菜穂子、付託委員会は総務文教常任委員会。埼玉県知事及び埼玉県教育委員会教育長に対し、再編について両校存続案を含む複数案の比較検討、検討内容・背景・経緯や判断根拠資料の提示、熊谷市内での説明会等の開催、十分な期間の確保、これらが行われるまでの再編実施・決定の見送りを求める意見書の提出を求める請願。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/485/seiganbunshohyou.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009485.html",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-iinkai-teishutsu-2",
+      "type": "委員会提出議案",
+      "number": 2,
+      "title": "埼玉県立熊谷高等学校と埼玉県立熊谷女子高等学校の再編案に関する当事者への丁寧な説明を求める意見書",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "提出者は総務文教常任委員会（委員長 大山美智子）、令和8年12月18日提出。理由は「両校の再編について、判断の根拠の提示並びに生徒や保護者等への説明及び意見の聴取を求めるため」。意見書は埼玉県知事及び埼玉県教育委員会教育長に対し、検討内容と背景・経緯、複数案を比較した結果及び判断根拠資料の提示、熊谷市内での説明会等の開催、十分な期間を確保した上での判断の3事項の実施を求める。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/536/iinkaiteishutu.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009536.html",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-giin-teishutsu-10",
+      "type": "議員提出議案",
+      "number": 10,
+      "title": "熊谷市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "令和8年12月18日提出。理由は「個人情報の保護に関する法律等の一部を改正する法律」の施行に伴い、罰則に関する規定の整備等を行うため。施行日は令和9年1月17日。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/521/gitei.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009521.html",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-117",
+      "type": "議案",
+      "number": 117,
+      "title": "熊谷市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "vote": "賛成多数（反対3、欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "議会の議長、副議長、常任委員会委員長、議会運営委員会委員長及び議員の期末手当支給割合の改定を行う条例改正（令和8年12月18日提出）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_11.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-118",
+      "type": "議案",
+      "number": 118,
+      "title": "熊谷市特別職の職員で常勤のものの給与及び旅費等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "市長、副市長及び教育長の期末手当支給割合の改定を行う条例改正（令和8年12月18日提出）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_11.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-119",
+      "type": "議案",
+      "number": 119,
+      "title": "熊谷市一般職職員の給与に関する条例等の一部を改正する条例",
+      "result": "原案可決",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "一般職職員の給与に関する条例等の一部改正（令和8年12月18日提出）。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_11.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-120",
+      "type": "議案",
+      "number": 120,
+      "title": "熊谷市教育委員会委員の任命について（小林敏宏氏）",
+      "result": "同意",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷市教育委員会委員の任命（小林敏宏氏）について同意を求めるもの。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-121",
+      "type": "議案",
+      "number": 121,
+      "title": "熊谷市固定資産評価審査委員会委員の選任について（栗木祥子氏）",
+      "result": "同意",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷市固定資産評価審査委員会委員の選任（栗木祥子氏）について同意を求めるもの。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-122",
+      "type": "議案",
+      "number": 122,
+      "title": "熊谷市固定資産評価審査委員会委員の選任について（松本一良氏）",
+      "result": "同意",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷市固定資産評価審査委員会委員の選任（松本一良氏）について同意を求めるもの。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-123",
+      "type": "議案",
+      "number": 123,
+      "title": "熊谷市固定資産評価審査委員会委員の選任について（塚本福典氏）",
+      "result": "同意",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "熊谷市固定資産評価審査委員会委員の選任（塚本福典氏）について同意を求めるもの。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-124",
+      "type": "議案",
+      "number": 124,
+      "title": "人権擁護委員候補者の推薦について（細野茂子氏）",
+      "result": "同意",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "人権擁護委員候補者の推薦（細野茂子氏）について同意を求めるもの。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-125",
+      "type": "議案",
+      "number": 125,
+      "title": "人権擁護委員候補者の推薦について（遠藤雅子氏）",
+      "result": "同意",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "人権擁護委員候補者の推薦（遠藤雅子氏）について同意を求めるもの。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-126",
+      "type": "議案",
+      "number": 126,
+      "title": "人権擁護委員候補者の推薦について（須藤一郎氏）",
+      "result": "同意",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "人権擁護委員候補者の推薦（須藤一郎氏）について同意を求めるもの。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf"
+      ]
+    },
+    {
+      "id": "2026-12-gian-127",
+      "type": "議案",
+      "number": 127,
+      "title": "人権擁護委員候補者の推薦について（中村真由美氏）",
+      "result": "同意",
+      "vote": "反対なし（欠席1、議長は採決に加わらず。議員別賛否はPDF表から確実に読み取れないため集計表記のみ）",
+      "summary": "人権擁護委員候補者の推薦（中村真由美氏）について同意を求めるもの。",
+      "discussion": "公式資料に質疑・討論要旨の掲載なし",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "member": "三浦和一",
+      "seat": 26,
+      "date": "2026-12-10",
+      "title": "校区連絡会と（仮称）熊谷市コミュニティ推進条例の制定について／若年女性に選ばれるまちづくりと人口流出対策について／歩くことを基本にしたまちづくりとほこみち制度の活用について",
+      "items": [
+        "校区連絡会と（仮称）熊谷市コミュニティ推進条例の制定について",
+        "若年女性に選ばれるまちづくりと人口流出対策について",
+        "歩くことを基本にしたまちづくりとほこみち制度の活用について"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "腰塚菜穂子",
+      "seat": 17,
+      "date": "2026-12-10",
+      "title": "国勢調査の確定値を踏まえた現状分析と施策の検証 －笑顔で暮らし続けられるまちの将来展望－／情報セキュリティ対策の現状と課題 －個人情報等を守り業務を継続するために－／様々な困りごとへの分野横断的な対応 －重層的支援体制整備事業の検討状況－",
+      "items": [
+        "国勢調査の確定値を踏まえた現状分析と施策の検証 －笑顔で暮らし続けられるまちの将来展望－",
+        "情報セキュリティ対策の現状と課題 －個人情報等を守り業務を継続するために－",
+        "様々な困りごとへの分野横断的な対応 －重層的支援体制整備事業の検討状況－"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "林幸子",
+      "seat": 22,
+      "date": "2026-12-10",
+      "title": "高齢者とペットが安心して暮らせる地域づくりについて －人と動物の命を守る福祉と動物愛護の連携について－／人工衛星画像とAIを活用した農地の作付確認及び農地管理の効率化について／高齢者肺炎球菌結合型ワクチン独自助成創設に向けて",
+      "items": [
+        "高齢者とペットが安心して暮らせる地域づくりについて －人と動物の命を守る福祉と動物愛護の連携について－",
+        "人工衛星画像とAIを活用した農地の作付確認及び農地管理の効率化について",
+        "高齢者肺炎球菌結合型ワクチン独自助成創設に向けて"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "石川広己",
+      "seat": 20,
+      "date": "2026-12-10",
+      "title": "「こども性暴力防止法」について／職員の働き方について",
+      "items": [
+        "「こども性暴力防止法」について",
+        "職員の働き方について"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "福田勝美",
+      "seat": 29,
+      "date": "2026-12-10",
+      "title": "アンダーパスについて／フレイル予防の推進と介護体制の充実について",
+      "items": [
+        "アンダーパスについて",
+        "フレイル予防の推進と介護体制の充実について"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "田中正",
+      "seat": 13,
+      "date": "2026-12-10",
+      "title": "熊谷市高齢社会対策について その3 (1)高齢者のひきこもりの実態把握について (2)行政との接点がない高齢者の早期発見について (3)訪問支援・アウトリーチの充実について (4)ひきこもりの予防と社会参加について (5)外出を妨げる要因について (6)複合的な課題を抱える高齢者の支援について (7)行政の責任体制と成果検証について",
+      "items": [
+        "熊谷市高齢社会対策について その3 (1)高齢者のひきこもりの実態把握について (2)行政との接点がない高齢者の早期発見について (3)訪問支援・アウトリーチの充実について (4)ひきこもりの予防と社会参加について (5)外出を妨げる要因について (6)複合的な課題を抱える高齢者の支援について (7)行政の責任体制と成果検証について"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "江田大助",
+      "seat": 4,
+      "date": "2026-12-10",
+      "title": "特定外来生物ナガエツルノゲイトウについて －被害拡大を未然に防ぐ対策強化を－／防災士の活用について －資格取得支援から活動支援へ－",
+      "items": [
+        "特定外来生物ナガエツルノゲイトウについて －被害拡大を未然に防ぐ対策強化を－",
+        "防災士の活用について －資格取得支援から活動支援へ－"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "池井光吉",
+      "seat": 6,
+      "date": "2026-12-11",
+      "title": "熊谷市の子育て家庭を取り巻く状況について (1)幼児期の保育・教育の状況について／公園遊具について",
+      "items": [
+        "熊谷市の子育て家庭を取り巻く状況について (1)幼児期の保育・教育の状況について",
+        "公園遊具について"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "川田勝巳",
+      "seat": 7,
+      "date": "2026-12-11",
+      "title": "農産物等のブランド化について (1)「晴れまち」事業の概要について (2)「晴れまち」事業の展開状況について (3)熊谷ブランド推進協議会について／学校体育館の暑さ対策について －「遮熱」と「断熱」について－",
+      "items": [
+        "農産物等のブランド化について (1)「晴れまち」事業の概要について (2)「晴れまち」事業の展開状況について (3)熊谷ブランド推進協議会について",
+        "学校体育館の暑さ対策について －「遮熱」と「断熱」について－"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "黒澤三千夫",
+      "seat": 23,
+      "date": "2026-12-11",
+      "title": "桜を守り、桜に続く熊谷の新たな魅力創造について",
+      "items": [
+        "桜を守り、桜に続く熊谷の新たな魅力創造について"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "白根佳典",
+      "seat": 10,
+      "date": "2026-12-11",
+      "title": "公共施設、老朽インフラ等の維持管理更新について",
+      "items": [
+        "公共施設、老朽インフラ等の維持管理更新について"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "小島正泰",
+      "seat": 18,
+      "date": "2026-12-11",
+      "title": "児童・生徒のインターネットの適正利用について",
+      "items": [
+        "児童・生徒のインターネットの適正利用について"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "新島一英",
+      "seat": 12,
+      "date": "2026-12-11",
+      "title": "慰霊塔等の維持管理について (1)荒川公園内の慰霊塔 (2)市内に点在する慰霊碑等／平和教育について (1)平和教育の取組について",
+      "items": [
+        "慰霊塔等の維持管理について (1)荒川公園内の慰霊塔 (2)市内に点在する慰霊碑等",
+        "平和教育について (1)平和教育の取組について"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "大山美智子",
+      "seat": 27,
+      "date": "2026-12-11",
+      "title": "養護教諭の複数配置を／図書館及び学校の図書の管理について",
+      "items": [
+        "養護教諭の複数配置を",
+        "図書館及び学校の図書の管理について"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "桜井くるみ",
+      "seat": 25,
+      "date": "2026-12-14",
+      "title": "子ども一人ひとりに寄り添う「アスポート学習支援事業」を熊谷市でも／イノシシの農業被害対策と捕獲の取組を",
+      "items": [
+        "子ども一人ひとりに寄り添う「アスポート学習支援事業」を熊谷市でも",
+        "イノシシの農業被害対策と捕獲の取組を"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "小林拓朗",
+      "seat": 2,
+      "date": "2026-12-14",
+      "title": "市職員の人材確保と育成について －行政サービスの担い手不足にどう対処していくべきか－／熊谷市業務継続計画（BCP）について －市は大規模災害時にどう備えているのか－",
+      "items": [
+        "市職員の人材確保と育成について －行政サービスの担い手不足にどう対処していくべきか－",
+        "熊谷市業務継続計画（BCP）について －市は大規模災害時にどう備えているのか－"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "臼杵健",
+      "seat": 5,
+      "date": "2026-12-14",
+      "title": "計画の進め方と情報公開について (1)荒川公園周辺再整備基本計画（案）の意見公募における、変更し得る事項と判断材料の明示 (2)荒川公園周辺再整備基本計画の策定後に定める事項の決定過程 (3)審議会・協議会等の会議資料と会議記録の公開／第3次熊谷市総合振興計画の策定の進め方について (1)策定の工程と政策の柱の決定過程 (2)市民ワークショップの意見の用い方と記録の公表 (3)子ども・若者の意見の聴取と反映／中長期の財政見通しの公表について (1)令和6年度決算審査意見への対応 (2)年度別の財政見通しの作成と公表",
+      "items": [
+        "計画の進め方と情報公開について (1)荒川公園周辺再整備基本計画（案）の意見公募における、変更し得る事項と判断材料の明示 (2)荒川公園周辺再整備基本計画の策定後に定める事項の決定過程 (3)審議会・協議会等の会議資料と会議記録の公開",
+        "第3次熊谷市総合振興計画の策定の進め方について (1)策定の工程と政策の柱の決定過程 (2)市民ワークショップの意見の用い方と記録の公表 (3)子ども・若者の意見の聴取と反映",
+        "中長期の財政見通しの公表について (1)令和6年度決算審査意見への対応 (2)年度別の財政見通しの作成と公表"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "小林國章",
+      "seat": 9,
+      "date": "2026-12-14",
+      "title": "熊谷市の学校施策について",
+      "items": [
+        "熊谷市の学校施策について"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "山本絢女",
+      "seat": 1,
+      "date": "2026-12-14",
+      "title": "（仮称）新熊谷衛生センターについて／熊谷市公共施設包括管理業務委託について／ウォーターPPPについて",
+      "items": [
+        "（仮称）新熊谷衛生センターについて",
+        "熊谷市公共施設包括管理業務委託について",
+        "ウォーターPPPについて"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "千葉義浩",
+      "seat": 16,
+      "date": "2026-12-14",
+      "title": "籠原駅を中心とした熊谷市西部地域の持続可能なまちづくりについて (1)籠原・三尻地区の人口動態と将来人口について ア 人口動態と将来人口 (2)籠原駅周辺地区都市再生整備計画の成果と今後の整備方針について ア 整備計画の成果と課題 イ 今後の整備方針 (3)交通渋滞の解消と道路ネットワークの充実について ア 交通環境の現状と課題 イ 今後の道路整備方針 (4)秩父鉄道旧三ヶ尻線の廃線跡地の有効活用について ア 廃線跡地の現状と検討経緯 イ 廃線跡地の有効活用 (5)雨水排水対策と生活道路の整備について ア 浸水被害と雨水排水対策 イ 道路・側溝整備要望への対応 (6)公共施設及び行政サービスの充実について ア 公共施設及び行政サービスの現状 イ 西部地域の行政サービス拠点 (7)熊谷市西部地域の将来像について ア 本市が考える西部地域の将来像",
+      "items": [
+        "籠原駅を中心とした熊谷市西部地域の持続可能なまちづくりについて (1)籠原・三尻地区の人口動態と将来人口について ア 人口動態と将来人口 (2)籠原駅周辺地区都市再生整備計画の成果と今後の整備方針について ア 整備計画の成果と課題 イ 今後の整備方針 (3)交通渋滞の解消と道路ネットワークの充実について ア 交通環境の現状と課題 イ 今後の道路整備方針 (4)秩父鉄道旧三ヶ尻線の廃線跡地の有効活用について ア 廃線跡地の現状と検討経緯 イ 廃線跡地の有効活用 (5)雨水排水対策と生活道路の整備について ア 浸水被害と雨水排水対策 イ 道路・側溝整備要望への対応 (6)公共施設及び行政サービスの充実について ア 公共施設及び行政サービスの現状 イ 西部地域の行政サービス拠点 (7)熊谷市西部地域の将来像について ア 本市が考える西部地域の将来像"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    },
+    {
+      "member": "小鮒賢二",
+      "seat": 21,
+      "date": "2026-12-14",
+      "title": "荒川公園周辺再整備基本計画（案）について／熊谷駅南口周辺まちづくりビジョン（案）について",
+      "items": [
+        "荒川公園周辺再整備基本計画（案）について",
+        "熊谷駅南口周辺まちづくりビジョン（案）について"
+      ],
+      "answerSummary": "公式資料に答弁要旨の掲載なし（未掲載）",
+      "sourceUrls": [
+        "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+        "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "熊谷市議会（定例会情報）",
+      "url": "https://www.city.kumagaya.lg.jp/shisei/shigikai/index.html",
+      "kind": "html"
+    },
+    {
+      "label": "令和8年第4回（12月）定例会 審議日程",
+      "url": "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1008932.html",
+      "kind": "html"
+    },
+    {
+      "label": "審議日程（PDF）",
+      "url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/008/932/0812nittei.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "令和8年第4回（12月）定例会 議案一覧",
+      "url": "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009481.html",
+      "kind": "html"
+    },
+    {
+      "label": "令和8年市長提出議案",
+      "url": "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1004625/1007099.html",
+      "kind": "html"
+    },
+    {
+      "label": "令和8年第4回（12月）定例会 審議結果",
+      "url": "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009482.html",
+      "kind": "html"
+    },
+    {
+      "label": "審議結果（11月30日議決分）（PDF）",
+      "url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/sinngikekka1130.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "審議結果（12月18日議決分）（PDF）",
+      "url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/482/1218kekka.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "令和8年第4回（12月）定例会 一般質問",
+      "url": "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009487.html",
+      "kind": "html"
+    },
+    {
+      "label": "一般質問通告一覧（PDF）",
+      "url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/487/situmon.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "令和8年第4回（12月）定例会 付託区分",
+      "url": "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009483.html",
+      "kind": "html"
+    },
+    {
+      "label": "付託区分表（PDF）",
+      "url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/483/hutakukubun.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "令和8年第4回（12月）定例会 請願要旨",
+      "url": "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009485.html",
+      "kind": "html"
+    },
+    {
+      "label": "請願要旨・請願文書表（PDF）",
+      "url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/485/seiganbunshohyou.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "令和8年第4回（12月）定例会 委員会提出議案",
+      "url": "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009536.html",
+      "kind": "html"
+    },
+    {
+      "label": "委員会提出議案第2号（PDF）",
+      "url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/536/iinkaiteishutu.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "令和8年第4回（12月）定例会 議員提出議案",
+      "url": "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1006744/1008982/1009521.html",
+      "kind": "html"
+    },
+    {
+      "label": "議員提出議案第10号（PDF）",
+      "url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/009/521/gitei.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "令和8年（12月）第4回定例会議案（市長提出議案No.5）（PDF）",
+      "url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "令和8年（12月）第4回定例会専決処分の報告（市長提出議案No.6）（PDF）",
+      "url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_06.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "令和8年12月市議会定例会提案理由（市長提出議案No.10）（PDF）",
+      "url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_10.pdf",
+      "kind": "pdf"
+    },
+    {
+      "label": "熊谷市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例ほか2件（市長提出議案No.11）（PDF）",
+      "url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_11.pdf",
+      "kind": "pdf"
+    }
+  ]
+}

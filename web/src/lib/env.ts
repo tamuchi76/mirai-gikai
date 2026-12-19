@@ -3,7 +3,7 @@
  * アプリケーション全体で使用する環境変数を一元管理
  */
 
-// みらい議会＠大泉町では Supabase は使わず、Neon（DATABASE_URL）または
+// みらい議会＠熊谷市では Supabase は使わず、Neon（DATABASE_URL）または
 // 同梱JSONで動作する。旧本家機能向けの Supabase 環境変数は任意。
 
 const chatDailyUserCostLimitUsdRaw =

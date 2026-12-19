@@ -119,7 +119,7 @@
   --color-mirai-gradient-end: #dbe7f5;
 
   /* Team Mirai brand (party design system) */
-  --color-mirai-brand-teal: #1e3a5f;
+  --color-mirai-brand-teal: #14532d;
   --color-mirai-brand-teal-hover: #16304f;
   --color-mirai-brand-teal-deep: #12283f;
   --color-mirai-brand-teal-ink: #0d1f33;
@@ -147,7 +147,7 @@
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: #1e3a5f;
+  --primary: #14532d;
   --primary-accent: #16304f;
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);

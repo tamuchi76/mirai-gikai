@@ -1,30 +1,30 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-const REPO = "https://github.com/tamuchi76/mirai-gikai";
+const REPO = "https://github.com/tamuchi76/mirai-gikai/tree/kumagaya";
 
 export default function MainGroupLayout({ children }: { children: ReactNode }) {
   return (
     <div className="flex min-h-dvh flex-col bg-[#f7f4ee] text-neutral-900">
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:bg-white focus:p-3 focus:font-bold focus:text-[#1e3a5f] focus:underline"
+        className="sr-only focus:not-sr-only focus:bg-white focus:p-3 focus:font-bold focus:text-[#14532d] focus:underline"
       >
         本文へ移動
       </a>
-      <header className="border-b-2 border-[#1e3a5f] bg-white">
+      <header className="border-b-2 border-[#14532d] bg-white">
         <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-4">
           <Link
             href="/"
-            className="text-xl font-bold text-[#1e3a5f] underline-offset-4 hover:underline"
+            className="text-xl font-bold text-[#14532d] underline-offset-4 hover:underline"
           >
-            みらい議会＠大泉町
+            みらい議会＠熊谷市
           </Link>
           <nav aria-label="サイト内">
             <ul className="flex flex-wrap gap-x-5 gap-y-1 font-bold">
               <li>
                 <Link
-                  className="text-[#1e3a5f] underline underline-offset-4"
+                  className="text-[#14532d] underline underline-offset-4"
                   href="/bills"
                 >
                   議案一覧
@@ -32,7 +32,7 @@ export default function MainGroupLayout({ children }: { children: ReactNode }) {
               </li>
               <li>
                 <Link
-                  className="text-[#1e3a5f] underline underline-offset-4"
+                  className="text-[#14532d] underline underline-offset-4"
                   href="/terms"
                 >
                   利用規約
@@ -40,7 +40,7 @@ export default function MainGroupLayout({ children }: { children: ReactNode }) {
               </li>
               <li>
                 <Link
-                  className="text-[#1e3a5f] underline underline-offset-4"
+                  className="text-[#14532d] underline underline-offset-4"
                   href="/privacy"
                 >
                   プライバシーポリシー
@@ -48,7 +48,7 @@ export default function MainGroupLayout({ children }: { children: ReactNode }) {
               </li>
               <li>
                 <a
-                  className="text-[#1e3a5f] underline underline-offset-4"
+                  className="text-[#14532d] underline underline-offset-4"
                   href={`${REPO}/issues`}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -63,9 +63,9 @@ export default function MainGroupLayout({ children }: { children: ReactNode }) {
       <main id="main-content" className="flex-1">
         {children}
       </main>
-      <footer className="border-t-2 border-[#1e3a5f] bg-white">
+      <footer className="border-t-2 border-[#14532d] bg-white">
         <div className="mx-auto max-w-5xl space-y-3 px-4 py-8 leading-8 text-neutral-900">
-          <p className="font-bold">みらい議会＠大泉町</p>
+          <p className="font-bold">みらい議会＠熊谷市</p>
           <p>
             これは政党チームみらいが運営しているものではありません。個人が非公式に運営するサイトです。
             AIインタビュー等のAI機能は提供していません。
@@ -74,7 +74,7 @@ export default function MainGroupLayout({ children }: { children: ReactNode }) {
           <ul className="flex flex-wrap gap-x-5 gap-y-1 font-bold">
             <li>
               <Link
-                className="text-[#1e3a5f] underline underline-offset-4"
+                className="text-[#14532d] underline underline-offset-4"
                 href="/terms"
               >
                 利用規約
@@ -82,7 +82,7 @@ export default function MainGroupLayout({ children }: { children: ReactNode }) {
             </li>
             <li>
               <Link
-                className="text-[#1e3a5f] underline underline-offset-4"
+                className="text-[#14532d] underline underline-offset-4"
                 href="/privacy"
               >
                 プライバシーポリシー
@@ -90,7 +90,7 @@ export default function MainGroupLayout({ children }: { children: ReactNode }) {
             </li>
             <li>
               <Link
-                className="text-[#1e3a5f] underline underline-offset-4"
+                className="text-[#14532d] underline underline-offset-4"
                 href="/developers"
               >
                 開発者向け・ソースコード
@@ -98,7 +98,7 @@ export default function MainGroupLayout({ children }: { children: ReactNode }) {
             </li>
             <li>
               <a
-                className="text-[#1e3a5f] underline underline-offset-4"
+                className="text-[#14532d] underline underline-offset-4"
                 href={REPO}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -108,7 +108,7 @@ export default function MainGroupLayout({ children }: { children: ReactNode }) {
             </li>
             <li>
               <a
-                className="text-[#1e3a5f] underline underline-offset-4"
+                className="text-[#14532d] underline underline-offset-4"
                 href={`${REPO}/issues`}
                 target="_blank"
                 rel="noopener noreferrer"

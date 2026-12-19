@@ -26,22 +26,22 @@ const notoSerifJP = Noto_Serif_JP({
 
 const isDev = process.env.NODE_ENV === "development";
 const isStaging = process.env.VERCEL_TARGET_ENV === "staging";
-const siteTitle = "みらい議会＠大泉町";
+const siteTitle = "みらい議会＠熊谷市";
 const siteDescription =
-  "大泉町議会の議案と一般質問を公式資料からまとめる、個人が非公式に運営するサイト";
-const siteName = "みらい議会＠大泉町";
+  "熊谷市議会の議案と一般質問を公式資料からまとめる、個人が非公式に運営するサイト";
+const siteName = "みらい議会＠熊谷市";
 const ogImage = {
-  url: "/ogp-oizumi.webp",
+  url: "/ogp-kumagaya.webp",
   width: 1200,
   height: 630,
-  alt: "みらい議会＠大泉町のイメージ（AIが生成した画像）",
+  alt: "みらい議会＠熊谷市のイメージ（AIが生成した画像）",
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL(env.webUrl),
   title: siteTitle,
   description: siteDescription,
-  keywords: [siteName, "大泉町", "大泉町議会", "議案", "一般質問"],
+  keywords: [siteName, "熊谷市", "熊谷市議会", "議案", "一般質問"],
   icons: {
     icon: isDev
       ? "/icons/pwa/icon_dev_192_v3.png"
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#1e3a5f",
+  themeColor: "#14532d",
 };
 
 export default function RootLayout({
@@ -94,7 +94,7 @@ export default function RootLayout({
       <body
         className={`${notoSansJP.variable} ${lexendGiga.variable} ${notoSerifJP.variable} font-sans antialiased bg-mirai-surface-light`}
       >
-        <NextTopLoader showSpinner={false} color="#1e3a5f" />
+        <NextTopLoader showSpinner={false} color="#14532d" />
         {children}
       </body>
     </html>

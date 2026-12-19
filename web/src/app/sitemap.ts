@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { allBillIds } from "@/features/oizumi/data";
+import { allBillIds } from "@/features/kumagaya/data";
 import { env } from "@/lib/env";
 
 export default function sitemap(): MetadataRoute.Sitemap {

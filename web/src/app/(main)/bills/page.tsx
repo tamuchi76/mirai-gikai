@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getSessions } from "@/features/oizumi/data";
+import { getSessions } from "@/features/kumagaya/data";
 
 export default async function BillsPage() {
   const sessions = await getSessions();
@@ -29,7 +29,7 @@ export default async function BillsPage() {
                 <p className="mt-2">
                   <Link
                     href={`/bills/${b.id}`}
-                    className="font-bold text-[#1e3a5f] underline underline-offset-4"
+                    className="font-bold text-[#14532d] underline underline-offset-4"
                   >
                     {b.type}第{b.number}号「{b.title}」のページを開く
                   </Link>

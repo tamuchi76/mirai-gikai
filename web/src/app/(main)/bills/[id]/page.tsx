@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { allBillIds, datesText, getBill } from "@/features/oizumi/data";
+import { allBillIds, datesText, getBill } from "@/features/kumagaya/data";
 
 export function generateStaticParams() {
   return allBillIds().map((id) => ({ id }));
@@ -14,10 +14,10 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { id } = await params;
   const found = await getBill(id);
-  if (!found) return { title: "議案が見つかりません｜みらい議会＠大泉町" };
+  if (!found) return { title: "議案が見つかりません｜みらい議会＠熊谷市" };
   const { bill } = found;
   return {
-    title: `${bill.type}第${bill.number}号 ${bill.title}｜みらい議会＠大泉町`,
+    title: `${bill.type}第${bill.number}号 ${bill.title}｜みらい議会＠熊谷市`,
     description: bill.summary ?? undefined,
   };
 }
@@ -36,9 +36,9 @@ export default async function BillPage({
       <p>
         <Link
           href="/"
-          className="font-bold text-[#1e3a5f] underline underline-offset-4"
+          className="font-bold text-[#14532d] underline underline-offset-4"
         >
-          みらい議会＠大泉町のトップページへ戻る
+          みらい議会＠熊谷市のトップページへ戻る
         </Link>
       </p>
       <h1 className="mt-4 text-2xl font-bold leading-snug text-neutral-900 sm:text-3xl">
@@ -76,7 +76,7 @@ export default async function BillPage({
                 href={url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-bold text-[#1e3a5f] underline underline-offset-4"
+                className="font-bold text-[#14532d] underline underline-offset-4"
               >
                 {bill.type}第{bill.number}号「{bill.title}」の公式資料
                 {url.toLowerCase().includes(".pdf")
@@ -90,7 +90,7 @@ export default async function BillPage({
         <p className="mt-3 text-neutral-900">公式出典リンクは未掲載です。</p>
       )}
       <p className="mt-8 leading-8 text-neutral-900">
-        このページは個人が非公式に運営する「みらい議会＠大泉町」の要約です。正確さは公式資料が優先します。
+        このページは個人が非公式に運営する「みらい議会＠熊谷市」の要約です。正確さは公式資料が優先します。
       </p>
     </article>
   );
